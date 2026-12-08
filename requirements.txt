@@ -1,0 +1,6 @@
+pydantic
+google-search-results
+langchain-core
+langgraph
+python-dotenv
+serapi

@@ -1,0 +1,23 @@
+[project]
+name = "lead-generator-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Saahil", email = "saahilgrover08@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "google-search-results>=2.4.2",
+    "langchain-core>=1.9.2",
+    "langgraph>=1.2.25",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+lead-generator-agent = "lead_generator_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
